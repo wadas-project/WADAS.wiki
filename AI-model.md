@@ -1,0 +1,1 @@
+Here you will find details about the AI model selected for WADAS.
