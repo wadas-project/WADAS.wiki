@@ -1,1 +1,1 @@
-Here you will find details about the AI model selected for WADAS.
+The suggested AI model selected for WADAS is [PyTorch Wildlife](https://github.com/microsoft/CameraTraps).
