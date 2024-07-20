@@ -10,5 +10,6 @@ This section will list WADAS software requirements.
 * [HLR5] The system shall label each input with unique identifier (e.g., Tunnel entrance 1 camera).
 
 ## Use case1: Tunnel monitoring - requirements ##
-* [UC1HLR1] The system shall differentiate images coming from cameras facing the tunnel entrance vs cameras facing the inside of the tunnel.
+* [UC1HLR1] The system shall be equipped with two cameras per tunnel entrance (one facing out, une facing in).
+* [UC1HLR2] The system shall differentiate images coming from cameras facing the tunnel entrance vs cameras facing the inside of the tunnel.
 ## Performance requirements ##
