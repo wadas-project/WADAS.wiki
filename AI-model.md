@@ -1,1 +1,2 @@
 The suggested AI model selected for WADAS is [PyTorch Wildlife](https://github.com/microsoft/CameraTraps).
+The europe-specific derivative suitable for bear detection is provided by [EcoAssist](https://github.com/PetervanLunteren/EcoAssist) project.
