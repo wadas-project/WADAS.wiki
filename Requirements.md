@@ -10,29 +10,29 @@ This section will list WADAS software requirements.
     * [x] [HLR3.1] The system shall process images provided from USB Camera input.
     * [HLR3.2] The system shall process images provided from remote input (See supported protocols).
         * [x] [HLR3.3.1] The system shall process images provided from remote input through FTPS protocol.
-* [HLR4] The system shall allow the user to select on which of the supported interface(s) run the animal recognition algorithm.
-* [HLR5] The system shall label each input with unique identifier (e.g., Tunnel entrance 1 camera).
-* [HLR6] The system shall store the location information of a camera (e.g., street number@km or railway tunnel #).
-* [HLR7] The system shall log detection episodes into local db (or file).
+* [ ] [HLR4] The system shall allow the user to select on which of the supported interface(s) run the animal recognition algorithm.
+* [ ] [HLR5] The system shall label each input with unique identifier (e.g., Tunnel entrance 1 camera).
+* [ ] [HLR6] The system shall store the location information of a camera (e.g., street number@km or railway tunnel #).
+* [ ] [HLR7] The system shall log detection episodes into local db (or file).
 * [x] [HLR8] The system shall provide the configuration persistance through configuration file (e.g. YAML format).
 * [x] [HLR9] The system shall provide UI interface.
 * [x] [HLR10] When an animal is detected by detection algorithm, the system shall provide a classification option to identify the type of animal.
 * [x] [HLR11] The system shall expose configuration options allowing the tuning of the Ai model accuracy.
     * [x] [HLR11.1] The system shall expose configuration option for detection probability treshold.
     * [x] [HLR11.2] The system shall expose configuration option for the classification probability threshold.
-* [HLR12] The system shall expose configuration option for camera inputs.
+* [ ] [HLR12] The system shall expose configuration option for camera inputs.
     * [x] [HLR12.1] The system shall expose FPS sampling configuration options for USB cameras.
-* [HLR13] The system shall provide different operation modes.
+* [ ] [HLR13] The system shall provide different operation modes.
     * [x] [HLR13.1] The system shall provide the test model operation mode.
     * [x] [HLR13.2] The system shall provide the animal detection operation mode.
     * [x] [HLR13.3] The system shall provide the animal detection and classification operation mode.
-    *[HLR13.4] The system shall provide the bear detection operation mode.
-    *[HLR13.5] The system shall provide the tunnel operation mode.
+    * [ ] [HLR13.4] The system shall provide the bear detection operation mode.
+    * [ ] [HLR13.5] The system shall provide the tunnel operation mode.
 * [x] [HLR14] The system shall offer the selection of the operation mode to the user
 
 ## Use case1: Tunnel monitoring - requirements ##
-* [UC1HLR1] The system shall be equipped with two cameras per tunnel entrance (one facing out, une facing in).
-* [UC1HLR2] The system shall differentiate images coming from cameras facing the tunnel entrance vs cameras facing the inside of the tunnel.
-* [UC1HLR3] The system shall provide a configurability option to enable "tunnel mode" detection.
+* [ ] [UC1HLR1] The system shall be equipped with two cameras per tunnel entrance (one facing out, une facing in).
+* [ ] [UC1HLR2] The system shall differentiate images coming from cameras facing the tunnel entrance vs cameras facing the inside of the tunnel.
+* [ ] [UC1HLR3] The system shall provide a configurability option to enable "tunnel mode" detection.
 
 ## Performance requirements ##
