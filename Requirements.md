@@ -11,7 +11,8 @@ This section will list WADAS software requirements.
     * [ ] [HLR3.2] The system shall process images provided from remote input (See supported protocols).
         * [x] [HLR3.2.1] The system shall process images provided from remote input through FTPS protocol.
             * [x] [HLR3.2.1.1] The system shall accept only allowed file types (jpg, png, mp4, txt) for security reason.
-* [ ] [HLR4] The system shall allow the user to select on which of the supported interface(s) run the animal recognition algorithm.
+* [x] [HLR4] The system shall allow the user to select on which of the configured cameras run the animal recognition algorithm.
+    * [x] [HLR4] The system shall allow the configuration of the camera enablement status.
 * [ ] [HLR5] The system shall label each input with unique identifier (e.g., Tunnel entrance 1 camera).
 * [ ] [HLR6] The system shall store the location information of a camera (e.g., street number@km or railway tunnel #).
 * [ ] [HLR7] The system shall log detection episodes into local db (or file).
