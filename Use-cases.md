@@ -1,7 +1,7 @@
 WADAS is meant to support following use cases:
 
 1. Tunnel monitoring
-2. Road intersection monitoring
+2. Road monitoring
 3. Custom spot monitoring (Marsican brown bear detector)
 4. Predators detection
 
@@ -12,9 +12,9 @@ As tunnels are one of the main threats to wildlife, it is important to detect an
 
 WADAS shall be able to detect any animal approaching the tunnel and signal a warning in order to stop the traffic within the tunnel. Moreover, WADAS shall be able to understand whether the animal has entered the tunnel and signal its presence untill it leaves and free the tunnel.
 
-## Use Case 2: Road intersection monitoring ##
+## Use Case 2: Road monitoring ##
 ![Road crossing](https://github.com/stefanodellosa-personal/WADAS/blob/main/wiki_imgs/road_crossing.webp)
-WADAS shall be able to detect any animal approaching a particularly dangerous road intersection (or long curve with no visibility for both drivers and animals) and alert the traffic in order to avoid accidents.
+WADAS shall be able to detect any animal approaching a particularly dangerous roads and intersections (or long curve with no visibility for both drivers and animals) and alert the traffic in order to avoid accidents.
 
 ## Use Case 3: Custom spot monitoring ##
 ![Ad-hoc monitoring](https://github.com/stefanodellosa-personal/WADAS/blob/main/wiki_imgs/trash_bins.webp)
