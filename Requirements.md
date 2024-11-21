@@ -8,9 +8,9 @@ This section will list WADAS software requirements.
     * [x] [HLR2.3] When email based alert notification is selected, the system shall propagate animal detection alert via email to selected mail address(es).
 * [x] [HLR3] The system shall process images provided in input from selectable interface(s) (e.g., USB, remote, etc). 
     * [x] [HLR3.1] The system shall process images provided from USB Camera input.
-    * [HLR3.2] The system shall process images provided from remote input (See supported protocols).
+    * [ ] [HLR3.2] The system shall process images provided from remote input (See supported protocols).
         * [x] [HLR3.2.1] The system shall process images provided from remote input through FTPS protocol.
-              * [x] [HLR3.2.1.1] The system shall accept only allowed file types (jpg, png, mp4, txt) for security reason.
+            * [x] [HLR3.2.1.1] The system shall accept only allowed file types (jpg, png, mp4, txt) for security reason.
 * [ ] [HLR4] The system shall allow the user to select on which of the supported interface(s) run the animal recognition algorithm.
 * [ ] [HLR5] The system shall label each input with unique identifier (e.g., Tunnel entrance 1 camera).
 * [ ] [HLR6] The system shall store the location information of a camera (e.g., street number@km or railway tunnel #).
