@@ -9,7 +9,8 @@ This section will list WADAS software requirements.
 * [x] [HLR3] The system shall process images provided in input from selectable interface(s) (e.g., USB, remote, etc). 
     * [x] [HLR3.1] The system shall process images provided from USB Camera input.
     * [HLR3.2] The system shall process images provided from remote input (See supported protocols).
-        * [x] [HLR3.3.1] The system shall process images provided from remote input through FTPS protocol.
+        * [x] [HLR3.2.1] The system shall process images provided from remote input through FTPS protocol.
+              * [x] [HLR3.2.1.1] The system shall accept only allowed file types (jpg, png, mp4, txt) for security reason.
 * [ ] [HLR4] The system shall allow the user to select on which of the supported interface(s) run the animal recognition algorithm.
 * [ ] [HLR5] The system shall label each input with unique identifier (e.g., Tunnel entrance 1 camera).
 * [ ] [HLR6] The system shall store the location information of a camera (e.g., street number@km or railway tunnel #).
@@ -29,10 +30,21 @@ This section will list WADAS software requirements.
     * [ ] [HLR13.4] The system shall provide the bear detection operation mode.
     * [ ] [HLR13.5] The system shall provide the tunnel operation mode.
 * [x] [HLR14] The system shall offer the selection of the operation mode to the user
+* [x] [HLR15] The system shall allow the configuration of actuator(s).
+    * [x] [HLR15.1] The system shall offer the possibility to select Road Sign actuator type.
+    * [x] [HLR15.1] The system shall offer the possibility to configure Smart feeder actuator type.
+    * [x] [HLR15.1] The system shall allow the binding of actuator(s) with a configured camera.
 
 ## Use case1: Tunnel monitoring - requirements ##
 * [ ] [UC1HLR1] The system shall be equipped with two cameras per tunnel entrance (one facing out, une facing in).
 * [ ] [UC1HLR2] The system shall differentiate images coming from cameras facing the tunnel entrance vs cameras facing the inside of the tunnel.
 * [ ] [UC1HLR3] The system shall provide a configurability option to enable "tunnel mode" detection.
+
+## Use Case 2: Road monitoring - requirements ##
+
+## Use Case 3: Custom spot monitoring - requirements ##
+
+## Use Case 4: predators detection - requirements ##
+* [] [UC4HLR] The system shall be able to notify presence of an animal only when classified animal is a bear.
 
 ## Performance requirements ##
