@@ -45,6 +45,6 @@ This section will list WADAS software requirements.
 ## Use Case 3: Custom spot monitoring - requirements ##
 
 ## Use Case 4: predators detection - requirements ##
-* [] [UC4HLR] The system shall be able to notify presence of an animal only when classified animal is a bear.
+* [ ] [UC4HLR] The system shall be able to notify presence of an animal only when classified animal is a bear.
 
 ## Performance requirements ##
